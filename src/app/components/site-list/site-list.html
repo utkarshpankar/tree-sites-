@@ -1,0 +1,63 @@
+
+<div class="container mt-5">
+
+  <div class="d-flex justify-content-between mb-4">
+    <h2>Tree Planting Sites</h2>
+
+    <a routerLink="/sites/new" class="btn btn-success">
+      Add site
+    </a>
+  </div>
+
+  <p>Updated {{ seconds }} seconds ago</p>
+
+  <input type="text" class="form-control mb-3" placeholder="Search sites" [(ngModel)]="searchText"
+  >
+
+  @if (loading) {
+    <p>Loading...</p>
+  }
+
+  @if (error) {
+    <p class="text-danger">{{ error }}</p>
+  }
+
+  @if (!loading && !error) {
+
+    <div class="list-group">
+
+      @for (site of filteredSites; track site.id) {
+
+        <div class="list-group-item d-flex justify-content-between">
+
+          <div>
+            <h5>
+              <a
+                [routerLink]="['/sites', site.id]"
+                class="text-decoration-none"
+              >
+                {{ site.name }}
+              </a>
+            </h5>
+
+            <p>Trees planted: {{ site.treesPlanted }}</p>
+          </div>
+
+          <button
+            class="btn btn-danger btn-sm"
+            (click)="deleteSite(site)"
+          >
+            Delete
+          </button>
+
+        </div>
+
+      } @empty {
+        <p>No sites yet.</p>
+      }
+
+    </div>
+
+  }
+
+</div>

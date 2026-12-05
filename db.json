@@ -1,0 +1,19 @@
+{
+  "sites": [
+    { "id": 1, "name": "Nashik Riverside Park", "treesPlanted": 320,
+      "contact": { "name": "Omkar Jadhav", "email": "omkar@greenwalk.in" },
+      "species": ["neem", "peepal"] },
+    { "id": 2, "name": "Nashik Ring Road", "treesPlanted": 150,
+      "contact": { "name": "Pooja Shinde", "email": "pooja@greenwalk.in" },
+      "species": ["banyan", "neem", "jamun"] },
+    { "id": 3, "name": "Aurangabad Hill Belt", "treesPlanted": 540,
+      "contact": { "name": "Nikhil More", "email": "nikhil@greenwalk.in" },
+      "species": ["teak", "neem"] },
+    { "id": 4, "name": "Kolhapur Lake Edge", "treesPlanted": 90,
+      "contact": { "name": "Aditi Pawar", "email": "aditi@greenwalk.in" },
+      "species": ["jamun"] },
+    { "id": 5, "name": "Satara School Ground", "treesPlanted": 60,
+      "contact": { "name": "Rohan Gaikwad", "email": "rohan@greenwalk.in" },
+      "species": ["mango", "gulmohar"] }
+  ]
+}
